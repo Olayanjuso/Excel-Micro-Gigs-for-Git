@@ -1,0 +1,18 @@
+let
+    Source = Excel.CurrentWorkbook(){[Name="Stock_Feed"]}[Content],
+    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Vendor_SKU", type text}, {"Item_Title_Raw", type text}, {"Stock_Count_Raw", type any}, {"Wholesale_Cost", type number}}),
+    #"Trimmed Text" = Table.TransformColumns(#"Changed Type",{{"Vendor_SKU", Text.Trim, type text}, {"Item_Title_Raw", Text.Trim, type text}}),
+    #"Replaced Value" = Table.ReplaceValue(#"Trimmed Text","OUT OF STOCK",0,Replacer.ReplaceValue,{"Stock_Count_Raw"}),
+    #"Changed Type1" = Table.TransformColumnTypes(#"Replaced Value",{{"Stock_Count_Raw", Int64.Type}}),
+    #"Filtered Rows" = Table.SelectRows(#"Changed Type1", each [Stock_Count_Raw] > 0),
+    #"Added Retail Price" = Table.AddColumn(#"Filtered Rows", "Variant Price", each 
+        if [Wholesale_Cost] <= 10 then Number.Round([Wholesale_Cost] * 2, 0, RoundingMode.Down) + 0.99
+        else if [Wholesale_Cost] <= 50 then Number.Round([Wholesale_Cost] * 1.5, 0, RoundingMode.Down) + 0.99
+        else if [Wholesale_Cost] <= 200 then Number.Round([Wholesale_Cost] * 1.3, 0, RoundingMode.Down) + 0.99
+        else Number.Round([Wholesale_Cost] * 1.2, 0, RoundingMode.Down) + 0.99, Currency.Type),
+    #"Added Handle" = Table.AddColumn(#"Added Retail Price", "Handle", each "prod-" & Text.Lower([Vendor_SKU]), type text),
+    #"Added Track Inventory" = Table.AddColumn(#"Added Handle", "Track Inventory", each "true", type text),
+    #"Renamed Columns" = Table.RenameColumns(#"Added Track Inventory",{{"Item_Title_Raw", "Title"}, {"Vendor_SKU", "Variant SKU"}}),
+    #"Final Schema" = Table.SelectColumns(#"Renamed Columns",{"Handle", "Title", "Variant Price", "Variant SKU", "Track Inventory"})
+in
+    #"Final Schema"

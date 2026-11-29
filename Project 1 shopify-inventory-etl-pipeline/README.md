@@ -1,5 +1,10 @@
 # 🛍️ Shopify Supplier Inventory ETL Pipeline
+![Excel](https://img.shields.io/badge/Excel-Power_Query-217346?style=flat&logo=microsoft-excel&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-Power_Query_M-blue?style=flat)
+![Shopify](https://img.shields.io/badge/Ready_For-Shopify_%7C_WooCommerce-96bf48?style=flat)
 ### Excel Power Query (M) — One-Click, Shopify-Ready
+
+
 
 > **Paste messy supplier feed → Click Refresh All → Get a clean Shopify upload file.**
 > No manual fixing. No overselling. No broken dates.
