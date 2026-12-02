@@ -1,0 +1,10 @@
+let
+    Source = Excel.CurrentWorkbook(){[Name="Bank_Statement"]}[Content],
+    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Bank_Description", type text}, {"Bank_Date", type datetime}, {"Bank_Amount", type number}}),
+    #"Trimmed Text" = Table.TransformColumns(#"Changed Type",{{"Bank_Description", Text.Trim, type text}}),
+    #"Added Custom" = Table.AddColumn(#"Trimmed Text", "Bank_Desc", each Text.Select([Bank_Description], {"0".."9"})),
+    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom",{{"Bank_Desc", Int64.Type}}),
+    #"Filtered Rows" = Table.SelectRows(#"Changed Type1", each true),
+    #"Changed Type2" = Table.TransformColumnTypes(#"Filtered Rows",{{"Bank_Amount", Currency.Type}})
+in
+    #"Changed Type2"
