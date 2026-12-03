@@ -3,12 +3,12 @@
 
 > ▶️ **Watch Demo:** [Watch 2-Minute Video Walkthrough on YouTube](https://youtu.be/zvzmMB0dE2E)
 
-[Excel](https://img.shields.io/badge/Excel-2021%2B-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-[Power Query](https://img.shields.io/badge/Power_Query-ETL-F2C811?style=flat-square)
-[Power Pivot](https://img.shields.io/badge/Power_Pivot-Data_Model-0F2A44?style=flat-square)
-[DAX](https://img.shields.io/badge/DAX-Measures-0078D4?style=flat-square)
-[HR Analytics](https://img.shields.io/badge/HR-Payroll_KPI-2ECC71?style=flat-square)
-[Status](https://img.shields.io/badge/Status-Complete-2ECC71?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-2021%2B-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-ETL-F2C811?style=flat-square)
+![Power Pivot](https://img.shields.io/badge/Power_Pivot-Data_Model-0F2A44?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-Measures-0078D4?style=flat-square)
+![HR Analytics](https://img.shields.io/badge/HR-Payroll_KPI-2ECC71?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Complete-2ECC71?style=flat-square)
 
 > An executive-ready, single-page **HR & Payroll Analytics Dashboard** built in Microsoft Excel using **Power Query**, **Power Pivot (Data Model)**, and **DAX Measures**. Analyze a 1,000-employee roster by **Department** and **Employment Type** with a single click, without exposing raw tables or clutter.
 
