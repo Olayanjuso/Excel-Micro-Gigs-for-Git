@@ -27,14 +27,11 @@ No formulas to fix. No manual work every week.
 
 | # | Project | Problem I Solved | Stack |
 | :--- | :--- | :--- | :--- |
-| **01** | **[Shopify Supplier Inventory ETL Pipeline →](/Project%201%20shopify-inventory-etl-pipeline/README.md)** | Cleaned messy supplier feeds, parsed 4 mixed date formats, calculated 40% retail markup, and deduplicated SKUs *safely* — keeping the latest update, not deleting it. | Excel / Power Query (M) |
-| **02** | **[Bank & Ledger Reconciliation →](./02-bank-ledger-reconciliation/README.md)** | Matched messy bank statements vs internal ledgers, flagged missing transactions, and resolved date / amount mismatches. | Power Query / Python |
-| **03** | **[Sales & Commission Consolidator →](./03-sales-commission-consolidator/README.md)** | Combined dozens of regional / monthly CSVs into one master file and auto-calculated tiered sales rep commissions. | Power Query (M) |
-| **02** | **[CRM Lead Deduplication Engine →](/Project%202%20The%20Messy%20CRM%20Cleanup%20Pipeline/README.md)** | Standardized phones, emails & company names, merged duplicate contacts, and flagged incomplete records before CRM import. | Python (Pandas) / Excel |
-| **05** | **[PDF Invoice Extractor →](./05-pdf-invoice-extractor/README.md)** | Extracted line items, dates & vendors from batch PDF invoices into a structured Excel expense tracker. | Python / pdfplumber |
-| **06** | **[AR Aging & Late-Fee Tracker →](./06-ar-aging-tracker/README.md)** | Categorized unpaid invoices into 30 / 60 / 90+ day buckets and auto-calculated late-payment penalties. | Excel / Power Query |
-| **07** | **[Multi-Channel Profit Analyzer →](./07-ecommerce-profit-analyzer/README.md)** | Merged Shopify, Amazon & payment payouts to show true net profit per SKU after refunds, shipping & fees. | Power Query / DAX |
-| **08** | **[Executive KPI Dashboard →](./08-executive-kpi-dashboard/README.md)** | Turned raw operational exports into a refreshable dashboard with slicers, trends & variance alerts. | Excel / Power Query |
+| **01** | **[Shopify Supplier Inventory ETL Pipeline →](./Project%201%20shopify-inventory-etl-pipeline/README.md)** | Cleaned messy supplier feeds, parsed 4 mixed date formats, calculated 40% retail markup, and deduplicated SKUs *safely* — keeping the latest update, not deleting it. | Excel / Power Query (M) |
+| **02** | **[CRM Lead Deduplication Engine →](./Project%202%20The%20Messy%20CRM%20Cleanup%20Pipeline/README.md)** | Standardized phones, emails & company names, merged duplicate contacts, and flagged incomplete records before CRM import. | Excel / Power Query (M) |
+| **03** | **[E-Commerce & Pricing Markup Automation →](./Project%204%20E-Commerce%20Inventory%20&%20Pricing%20Markup%20Automation/README.md)** | Cleaned messy multi-channel product feeds, standardized prices & categories, and auto-calculated retail markup, margin & final selling price per SKU. | Excel / Power Query (M) |
+| **04** | **[Corporate Cash Flow Reconciliation & Bank Statement Matcher →](./Project%205%20The%20Corporate%20Cash%20Flow%20Reconciliation%20&%20Bank%20Statement%20Matcher/README.md)** | Matched messy bank statements vs internal ledgers, flagged missing transactions, and resolved date / amount mismatches. | Excel / Power Query (M) |
+| **05** | **[Interactive HR & Payroll KPI Dashboard →](./Project%206%20The%20Interactive%20HR%20&%20Payroll%20KPI%20Dashboard/README.md)** | Turned raw HR & payroll exports into a refreshable dashboard with slicers, headcount trends, payroll variance & attrition alerts. | Excel / Power Query |
 
 ---
 
@@ -43,7 +40,7 @@ No formulas to fix. No manual work every week.
 1.  Pick a project above that matches your problem
 2.  Click it to see the **Before vs After**
 3.  Download the Excel file and press **Refresh All** to see it work
-4.  Check the full M code  if you want to see how it was written
+
 
 ---
 
@@ -58,3 +55,7 @@ I can automate it for you in 2-3 days.
 * **Email:** *[Insert Your Contact Email Here]*
 
 > **Message me with:** "I have [X file] I clean every [week/month] and it takes me [X hours]" — and I'll tell you exactly how I'd automate it.
+
+
+
+
